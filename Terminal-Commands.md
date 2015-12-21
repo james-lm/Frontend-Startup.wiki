@@ -1,4 +1,4 @@
-### Styles & Scripts Compile Command (less)
+### Styles(less) & Scripts Compile Command
 
 npm install
 

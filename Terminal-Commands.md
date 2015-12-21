@@ -1,4 +1,4 @@
-### Styles(less) & Scripts Compile Command
+### Styles(less) & Scripts(minify) Compile Command
 
 npm install
 

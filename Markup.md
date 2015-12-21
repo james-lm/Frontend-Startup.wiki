@@ -20,10 +20,9 @@
   </div>
 
 </div>
-</pre>
 
 **style**
-<pre>
+
 .section {
    ....
 }
@@ -44,11 +43,9 @@
      p {}
    }
 }
-</pre>
 
 
 **New Section Override**
-<pre>
 <div class="section section-clients">
   <div class="container">
       <div class="section-heading">
@@ -61,8 +58,9 @@
         </ul>
       </div>
   </div>
-</div></pre>
-<pre>
+</div>
+
+
 .section-clients {
   .section-title {
     ....

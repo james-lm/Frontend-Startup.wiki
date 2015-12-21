@@ -1,8 +1,8 @@
 **default markup for sections**
 
 
-`<div class="section">`
-  `<div class="container">`
+`<div class="section">
+  <div class="container">`
       `<div class="section-heading">`
          `<h2 class="section-title">title</h2>`
          `<p>....`

@@ -2,25 +2,40 @@
 
 
 `<div class="section">`
+
   `<div class="container">`
+
       `<div class="section-heading">`
+
          `<h2 class="section-title">title</h2>`
+
          `<p>....`
+
       `</div>`
       `<div class="section-body copy">`
+
         `<h2>...`
+
         `<p>....`
+
       `</div>`
+
   `</div>`
+
 `</div>`
 
 **style**
+
 `.section {`
+
    `....`
+
 `}`
 
 `.section-header {`
+
    `....`
+
 `}`
 
 `.section-title {`

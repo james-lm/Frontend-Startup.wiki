@@ -1,6 +1,6 @@
 **default markup for sections**
 
-`<div class="section">
+<pre><div class="section">
 
   <div class="container">
 
@@ -19,7 +19,7 @@
 
   </div>
 
-</div>`
+</div><pre>
 
 **style**
 `.section {`

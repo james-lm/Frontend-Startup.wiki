@@ -1,7 +1,6 @@
 **default markup for sections**
 
-`
-<div class="section">
+`<div class="section">
 
   <div class="container">
 

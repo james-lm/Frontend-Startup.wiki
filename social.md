@@ -42,14 +42,14 @@
 
      &.facebook {
         > a {
-
+          &:hover {....
         }
      }
 
 
      &.twitter {
         > a {
-        
+          &:hover {....
         }
      }
 

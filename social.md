@@ -59,3 +59,22 @@
 
 
 ```
+
+**wrong**
+```
+li a:hover{
+  color: #38c0dd;
+}
+
+a.twitter:hover {
+  background-color: #55acee;
+}
+
+a.facebook:hover {
+  background-color: #3f5a94;
+}
+
+a.youtube:hover {
+  background-color: #e62117;
+}
+```

@@ -1,80 +1,81 @@
 **default markup for sections**
 
 
-<div class="section">
-  <div class="container">
-      <div class="section-heading">
-         <h2 class="section-title">title</h2>
-         <p>....
-      </div>
-      <div class="section-body copy">
-        <h2>...
-        <p>....
-      </div>
-  </div>
-</div>
+`<div class="section">`
+  `<div class="container">`
+      `<div class="section-heading">`
+         `<h2 class="section-title">title</h2>`
+         `<p>....`
+      `</div>`
+      `<div class="section-body copy">`
+        `<h2>...`
+        `<p>....`
+      `</div>`
+  `</div>`
+`</div>`
 
-.section {
-   ....
-}
+**style**
+`.section {`
+   `....`
+`}`
 
-.section-header {
-   ....
-}
+`.section-header {`
+   `....`
+`}`
 
-.section-title {
-   ....
-}
+`.section-title {`
+   `....`
+`}`
 
-.section-body {
-   ....
+`.section-body {`
+   `....`
 
-   &.copy {
-     h2 {}
-     p {}
-   }
-}
+   `&.copy {`
+     `h2 {}`
+     `p {}`
+   `}`
+`}`
 
 
 **New Section Override**
 
-<div class="section section-clients">
-  <div class="container">
-      <div class="section-heading">
-         <h2 class="section-title">title</h2>
-      </div>
-      <div class="section-body">
-        <ul class="brands">
-             <li>...
-                <img>...
-        </ul>
-      </div>
-  </div>
-</div>
+`<div class="section section-clients">`
+  `<div class="container">`
+      `<div class="section-heading">`
+         `<h2 class="section-title">title</h2>`
+      `</div>`
+      `<div class="section-body">`
+        `<ul class="brands">`
+             `<li>...`
+                `<img>...`
+        `</ul>`
+      `</div>`
+  `</div>`
+`</div>`
 
-.section-clients {
-  .section-title {
-    ....
-  }
+`.section-clients {`
+  `.section-title {`
+    `....`
+  `}`
 
-  .section-body {
-    .../
-  }
+  `.section-body {`
+    `.../`
+  `}`
 
-  .brand {  // pwd ra i.nested basta specific style
-    margin-top: 30px;
+  `.brand {  // pwd ra i.nested basta specific style`
+    `margin-top: 30px;`
 
-    > li {
-     }
-  }
+    `> li {`
+     `}`
+  `}`
 
-}
+`}`
 
-.brands {  // note ayaw i.nested ni sa .section-clients and default css kay para ma resused ra pud nato sa    
-  ......
+`.brands {  // note ayaw i.nested ni sa .section-clients and default css kay para ma resused ra pud nato sa    `
+  `......`
 
-  > li {
-    > img {
-    }
-  }
-}
+  `> li {`
+    `> img {`
+    `}`
+  `}`
+`}`
